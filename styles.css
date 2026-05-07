@@ -1,0 +1,41 @@
+.news-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/newsbg.png');
+    background-size: cover;
+    height: 85vh;
+    width: 70vw;
+}
+
+.news-cantainer-card {
+    background-color: #ffffff;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding: 25px;
+    text-align: left;
+    font-family: "Roboto";
+    height: 40vh;
+}
+
+.card-heading1 {
+    font-size: 12px;
+    color: #7b8794;
+}
+
+.card-heading2 {
+    font-size: 18px;
+    color: #323f4b;
+    font-weight: normal;
+}
+
+.card-paragraph {
+    font-size: 12px;
+    color: #7b8794;
+}
+
+.button {
+    font-size: 12px;
+    color: #ffffff;
+    border-radius: 10px;
+    background-color: #323f4b;
+    width: 120px;
+    height: 40px;
+}
